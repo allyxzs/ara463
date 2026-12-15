@@ -1,0 +1,17 @@
+{
+  "rotas": [
+    {"nome": "Lista de usuários", "metodo": "GET", "caminho": "/api/usuarios", "status": 200,
+     "cabecalhos": {"Content-Type": "application/json"},
+     "corpo": "{\"usuarios\":[{\"id\":1,\"nome\":\"Ada\"},{\"id\":2,\"nome\":\"Beto\"}],\"total\":2}"},
+    {"nome": "Um usuário", "metodo": "GET", "caminho": "/api/usuarios/:id", "status": 200,
+     "cabecalhos": {"Content-Type": "application/json"},
+     "corpo": "{\"id\":\"{{id}}\",\"nome\":\"Usuário {{id}}\",\"duble\":true}"},
+    {"nome": "Criar pedido", "metodo": "POST", "caminho": "/api/pedidos", "status": 201,
+     "cabecalhos": {"Content-Type": "application/json"},
+     "corpo": "{\"pedido\":1042,\"situacao\":\"recebido\"}"},
+    {"nome": "Relatório lento", "metodo": "GET", "caminho": "/api/relatorio", "status": 200,
+     "atraso_ms": 250, "cabecalhos": {"Content-Type": "application/json"},
+     "corpo": "{\"relatorio\":\"pronto\",\"linhas\":128}"},
+    {"nome": "Apagar usuário", "metodo": "DELETE", "caminho": "/api/usuarios/:id", "status": 204, "corpo": ""}
+  ]
+}
