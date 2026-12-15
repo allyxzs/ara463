@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Instalar Rust
+        uses: dtolnay/rust-toolchain@stable
+      - name: Lançador executável
+        run: chmod +x bin/ara463
+      - name: Testes
+        run: cargo test
+      - name: Demo determinística (duas rodadas idênticas)
+        run: |
+          cargo run --quiet -- demo > /tmp/demo1.txt
+          cargo run --quiet -- demo > /tmp/demo2.txt
+          diff /tmp/demo1.txt /tmp/demo2.txt
+          cat /tmp/demo1.txt
+      - name: grafico.svg confere byte a byte
+        run: |
+          cargo run --quiet -- grafico /tmp/grafico.svg
+          cmp assets/grafico.svg /tmp/grafico.svg
