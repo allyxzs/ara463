@@ -1,0 +1,13 @@
+[package]
+name = "ara463-duble"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 463 Dublê — servidor mock local de APIs com gravação e replay, em teatro de marionetes"
+license = "MIT"
+
+[[bin]]
+name = "ara463"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2
