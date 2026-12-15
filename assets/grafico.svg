@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="410" viewBox="0 0 640 410" role="img" aria-label="Cartaz do ARA 463 Dublê">
+  <rect width="640" height="410" fill="#f3e9d2"/>
+  <rect width="640" height="34" fill="#6d1420"/>
+  <rect x="8" width="13" height="34" fill="#93202f"/>
+  <rect x="40" width="13" height="34" fill="#93202f"/>
+  <rect x="72" width="13" height="34" fill="#93202f"/>
+  <rect x="104" width="13" height="34" fill="#93202f"/>
+  <rect x="136" width="13" height="34" fill="#93202f"/>
+  <rect x="168" width="13" height="34" fill="#93202f"/>
+  <rect x="200" width="13" height="34" fill="#93202f"/>
+  <rect x="232" width="13" height="34" fill="#93202f"/>
+  <rect x="264" width="13" height="34" fill="#93202f"/>
+  <rect x="296" width="13" height="34" fill="#93202f"/>
+  <rect x="328" width="13" height="34" fill="#93202f"/>
+  <rect x="360" width="13" height="34" fill="#93202f"/>
+  <rect x="392" width="13" height="34" fill="#93202f"/>
+  <rect x="424" width="13" height="34" fill="#93202f"/>
+  <rect x="456" width="13" height="34" fill="#93202f"/>
+  <rect x="488" width="13" height="34" fill="#93202f"/>
+  <rect x="520" width="13" height="34" fill="#93202f"/>
+  <rect x="552" width="13" height="34" fill="#93202f"/>
+  <rect x="584" width="13" height="34" fill="#93202f"/>
+  <rect x="616" width="13" height="34" fill="#93202f"/>
+  <rect y="34" width="640" height="5" fill="#c9a227"/>
+  <text x="320" y="74" text-anchor="middle" font-family="Georgia,serif" font-size="30" fill="#2b1d12">ARA 463 · Dublê</text>
+  <text x="320" y="98" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="14" fill="#6b4a2c">elenco de exemplo em cena</text>
+  <rect x="70" y="114" width="500" height="26" rx="3" fill="#fffaf0" stroke="#b39b62"/>
+  <rect x="70" y="114" width="86" height="26" fill="#2e6b4f"/>
+  <text x="113" y="132" text-anchor="middle" font-family="Courier New,monospace" font-size="13" fill="#ffeec2">GET</text>
+  <text x="168" y="132" font-family="Courier New,monospace" font-size="13" fill="#2b1d12">/api/usuarios → 200</text>
+  <text x="560" y="132" text-anchor="end" font-family="Georgia,serif" font-size="13" fill="#6b4a2c">Lista de usuários</text>
+  <rect x="70" y="148" width="500" height="26" rx="3" fill="#fffaf0" stroke="#b39b62"/>
+  <rect x="70" y="148" width="86" height="26" fill="#2e6b4f"/>
+  <text x="113" y="166" text-anchor="middle" font-family="Courier New,monospace" font-size="13" fill="#ffeec2">GET</text>
+  <text x="168" y="166" font-family="Courier New,monospace" font-size="13" fill="#2b1d12">/api/usuarios/:id → 200</text>
+  <text x="560" y="166" text-anchor="end" font-family="Georgia,serif" font-size="13" fill="#6b4a2c">Um usuário</text>
+  <rect x="70" y="182" width="500" height="26" rx="3" fill="#fffaf0" stroke="#b39b62"/>
+  <rect x="70" y="182" width="86" height="26" fill="#274b73"/>
+  <text x="113" y="200" text-anchor="middle" font-family="Courier New,monospace" font-size="13" fill="#ffeec2">POST</text>
+  <text x="168" y="200" font-family="Courier New,monospace" font-size="13" fill="#2b1d12">/api/pedidos → 201</text>
+  <text x="560" y="200" text-anchor="end" font-family="Georgia,serif" font-size="13" fill="#6b4a2c">Criar pedido</text>
+  <rect x="70" y="216" width="500" height="26" rx="3" fill="#fffaf0" stroke="#b39b62"/>
+  <rect x="70" y="216" width="86" height="26" fill="#2e6b4f"/>
+  <text x="113" y="234" text-anchor="middle" font-family="Courier New,monospace" font-size="13" fill="#ffeec2">GET</text>
+  <text x="168" y="234" font-family="Courier New,monospace" font-size="13" fill="#2b1d12">/api/relatorio → 200</text>
+  <text x="560" y="234" text-anchor="end" font-family="Georgia,serif" font-size="13" fill="#6b4a2c">Relatório lento</text>
+  <rect x="70" y="250" width="500" height="26" rx="3" fill="#fffaf0" stroke="#b39b62"/>
+  <rect x="70" y="250" width="86" height="26" fill="#93202f"/>
+  <text x="113" y="268" text-anchor="middle" font-family="Courier New,monospace" font-size="13" fill="#ffeec2">DELETE</text>
+  <text x="168" y="268" font-family="Courier New,monospace" font-size="13" fill="#2b1d12">/api/usuarios/:id → 204</text>
+  <text x="560" y="268" text-anchor="end" font-family="Georgia,serif" font-size="13" fill="#6b4a2c">Apagar usuário</text>
+  <text x="70" y="310" font-family="Georgia,serif" font-size="15" fill="#2b1d12">Bonecos por figurino (método)</text>
+  <text x="70" y="352" font-family="Courier New,monospace" font-size="13" fill="#2b1d12">DELETE</text>
+  <rect x="150" y="339" width="90" height="16" fill="#93202f"/>
+  <text x="248" y="352" font-family="Georgia,serif" font-size="13" fill="#2b1d12">1</text>
+  <text x="70" y="382" font-family="Courier New,monospace" font-size="13" fill="#2b1d12">GET</text>
+  <rect x="150" y="369" width="270" height="16" fill="#2e6b4f"/>
+  <text x="428" y="382" font-family="Georgia,serif" font-size="13" fill="#2b1d12">3</text>
+  <text x="70" y="412" font-family="Courier New,monospace" font-size="13" fill="#2b1d12">POST</text>
+  <rect x="150" y="399" width="90" height="16" fill="#274b73"/>
+  <text x="248" y="412" font-family="Georgia,serif" font-size="13" fill="#2b1d12">1</text>
+</svg>
