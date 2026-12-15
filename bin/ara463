@@ -1,0 +1,5 @@
+#!/bin/sh
+# Lançador local do ARA 463 Dublê (compila com cargo, sem rede).
+set -eu
+RAIZ=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+exec cargo run --quiet --manifest-path "$RAIZ/Cargo.toml" -- "$@"
